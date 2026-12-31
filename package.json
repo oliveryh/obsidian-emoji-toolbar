@@ -28,7 +28,7 @@
     "@emoji-mart/react": "1.1.1",
     "@twemoji/api": "^16.0.1",
     "emoji-mart": "5.6.0",
-    "react": "17.0.1",
+    "react": "19.3.1",
     "react-dom": "17.0.1"
   },
   "devDependencies": {
@@ -43,7 +43,7 @@
     "@rollup/plugin-replace": "6.0.3",
     "@rollup/plugin-typescript": "12.3.1",
     "@types/node": "22.20.5",
-    "@types/react": "17.0.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "17.0.2",
     "obsidian": "latest",
     "rollup": "4.68.8",
